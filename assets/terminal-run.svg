@@ -1,0 +1,26 @@
+<svg viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg" font-family="Menlo, Monaco, monospace">
+  <rect width="900" height="320" rx="14" fill="#1a1b22"/>
+
+  <!-- Title bar -->
+  <rect width="900" height="36" rx="14" fill="#2a2c3a"/>
+  <rect y="22" width="900" height="14" fill="#2a2c3a"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="68" cy="18" r="6" fill="#28c840"/>
+  <text x="450" y="23" fill="#9a9cb0" font-size="13" text-anchor="middle">Terminal</text>
+
+  <!-- Prompt lines -->
+  <text x="24" y="80" fill="#5fd0ff" font-size="16">$ cd testgithub2</text>
+  <text x="24" y="112" fill="#eef0f7" font-size="16">(navigates into the cloned project folder)</text>
+
+  <text x="24" y="160" fill="#5fd0ff" font-size="16">$ python3 tic_tac_toe.py</text>
+  <text x="24" y="192" fill="#eef0f7" font-size="16">(launches the native game window)</text>
+
+  <!-- Window pop-out illustration -->
+  <rect x="24" y="225" width="220" height="70" rx="8" fill="#2a2c3a" stroke="#5fd0ff" stroke-width="1.5"/>
+  <text x="134" y="252" fill="#5fd0ff" font-size="13" font-weight="700" text-anchor="middle">TIC · TAC · TOE</text>
+  <text x="134" y="272" fill="#eef0f7" font-size="11" text-anchor="middle">a Tkinter window opens</text>
+
+  <text x="300" y="270" fill="#ffd166" font-size="20">←</text>
+  <text x="330" y="272" fill="#ffd166" font-size="14">a real macOS app window appears</text>
+</svg>

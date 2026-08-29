@@ -1,0 +1,66 @@
+<svg viewBox="0 0 900 640" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="modeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5fd0ff"/>
+      <stop offset="100%" stop-color="#ff8a8a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="640" rx="16" fill="#1e1f29"/>
+
+  <!-- Title -->
+  <text x="450" y="55" fill="#eef0f7" font-size="26" font-weight="700" letter-spacing="2" text-anchor="middle">TIC · TAC · TOE</text>
+
+  <!-- Mode buttons -->
+  <rect x="300" y="80" width="120" height="34" rx="8" fill="url(#modeGrad)"/>
+  <text x="360" y="102" fill="#111" font-size="14" font-weight="700" text-anchor="middle">2 Players</text>
+  <rect x="430" y="80" width="130" height="34" rx="8" fill="#2a2c3a"/>
+  <text x="495" y="102" fill="#eef0f7" font-size="14" font-weight="700" text-anchor="middle">Vs Computer</text>
+
+  <!-- Status -->
+  <text x="450" y="150" fill="#eef0f7" font-size="18" text-anchor="middle">X's turn</text>
+
+  <!-- Board -->
+  <g id="board">
+    <!-- row1 -->
+    <rect x="330" y="175" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <text x="370" y="230" fill="#5fd0ff" font-size="42" font-weight="700" text-anchor="middle">X</text>
+    <rect x="418" y="175" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <rect x="506" y="175" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <text x="546" y="230" fill="#ff8a8a" font-size="42" font-weight="700" text-anchor="middle">O</text>
+    <!-- row2 -->
+    <rect x="330" y="263" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <rect x="418" y="263" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <text x="458" y="318" fill="#5fd0ff" font-size="42" font-weight="700" text-anchor="middle">X</text>
+    <rect x="506" y="263" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <!-- row3 -->
+    <rect x="330" y="351" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <rect x="418" y="351" width="80" height="80" rx="10" fill="#2a2c3a"/>
+    <rect x="506" y="351" width="80" height="80" rx="10" fill="#2a2c3a"/>
+  </g>
+
+  <!-- Scoreboard -->
+  <text x="450" y="465" fill="#c9cbe0" font-size="15" text-anchor="middle">X wins: 1     O wins: 0     Draws: 0</text>
+
+  <!-- Restart -->
+  <rect x="405" y="485" width="90" height="32" rx="8" fill="#2a2c3a"/>
+  <text x="450" y="506" fill="#eef0f7" font-size="13" font-weight="700" text-anchor="middle">Restart</text>
+
+  <!-- Callouts -->
+  <g stroke="#ffd166" stroke-width="2" fill="none">
+    <line x1="300" y1="97" x2="150" y2="97"/>
+    <line x1="586" y1="215" x2="720" y2="215"/>
+    <line x1="450" y1="150" x2="450" y2="90" stroke-dasharray="0"/>
+    <line x1="450" y1="140" x2="720" y2="90"/>
+    <line x1="450" y1="501" x2="720" y2="501"/>
+    <line x1="410" y1="465" x2="150" y2="440"/>
+  </g>
+
+  <g fill="#ffd166" font-size="14" font-weight="600">
+    <text x="40" y="102">1. Pick a mode</text>
+    <text x="725" y="95">2. Board updates live</text>
+    <text x="725" y="216">3. Click any empty cell</text>
+    <text x="725" y="506">4. Restart anytime</text>
+    <text x="20" y="435">5. Score tracked here</text>
+  </g>
+</svg>
